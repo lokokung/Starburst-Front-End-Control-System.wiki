@@ -4,6 +4,8 @@ The Starburst Front End Control System will provide means of controlling, monito
 ## Python Dependencies
 Because the core Starburst server runs CentOS 5.5, the common Python library to daemonize processes could not be used. Instead, the Python-Daemon at [GitHub](https://github.com/serverdensity/python-daemon) authored by [Author Link](http://www.jejik.com/articles/2007/02/a_simple_unix_linux_daemon_in_python/www.boxedice.com) was used in replacement. 
 
+Other dependencies include the mechanize module ([here](http://wwwsearch.sourceforge.net/mechanize/)).
+
 ## Project Supervision
 The Starburst LabJack Python Wrapper project is supervised under:
 
